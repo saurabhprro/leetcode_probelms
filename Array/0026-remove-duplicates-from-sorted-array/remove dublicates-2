@@ -1,0 +1,40 @@
+// Online Java Compiler
+// Use this editor to write, compile and run your Java code online
+import java.util.Set;
+import java.util.HashSet;
+import java.util.Arrays;
+
+class Main {
+    public int[] unique(int[] arr){
+        Set<Integer> number=new HashSet<>();
+        for(int num:arr){
+            number.add(num);
+        }
+        int index=0;
+        for(int n:number){
+            arr[index]=n;
+            index++;
+        }
+        return arr;
+        //below is for getting only length of unique element and we can use set also for it, and above is for getting firrt n then whatever remain using set
+        
+        // int uniqueIndex=0;
+        // for(int i=1;i<arr.length;i++){
+        //     if(arr[i]!=arr[uniqueIndex]){
+        //         uniqueIndex++;
+        //         arr[uniqueIndex]=arr[i];
+                
+        //     }
+        // }
+        // return uniqueIndex+1;
+    }
+        
+        // return number.size();
+    
+    public static void main(String[] args) {
+        Main m=new Main();
+        int[] arr={3,5,2,8,8};
+        int[] result=m.unique(arr);
+        System.out.println(Arrays.toString(result));
+    }
+}
